@@ -1,0 +1,4 @@
+AL-8183;p1;100.0;3;330.0;null;null;NO_PRESENTADO;Estandar
+JF-2410;p2;100.0;3;375.0;null;null;NO_PRESENTADO;false;Suite
+VR-5250;p3;100.0;3;375.0;2027-01-01;2027-01-11;ACTIVA;true;Suite
+WV-0072;La fe;100.0;3;285.0;null;null;NO_PRESENTADO;i32o4;Corporativa
